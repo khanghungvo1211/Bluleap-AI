@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+env/
+
+# Data
+data/
+*.flac
+*.wav
+*.mp3
+
+# Outputs
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db
